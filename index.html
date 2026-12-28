@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0A0A0A">
+    <meta name="description" content="منوی آنلاین رستوران و کافه دیار؛ غذاهای دست‌ساز، نوشیدنی و دسرهای ویژه.">
+    <title>منوی رستوران و کافه دیار</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="topbar">
+        <div class="topbar-note"><span class="topbar-dot" aria-hidden="true"></span> منوی رستوران و کافه دیار</div>
+        <div class="topbar-detail">غذاهای دست‌ساز <span aria-hidden="true">·</span> قهوه و دسرهای ویژه</div>
+    </div>
+
+    <header class="hero">
+        <div class="hero-inner">
+            <div class="hero-content">
+                <div class="brand-lockup">
+                    <svg class="brand-logo" viewBox="0 0 100 100" role="img" aria-labelledby="diyar-logo-title">
+                        <title id="diyar-logo-title">لوگوی رستوران و کافه دیار</title>
+                        <defs>
+                            <linearGradient id="diyar-gold" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0" stop-color="#F3E5AB"/>
+                                <stop offset=".48" stop-color="#D4AF37"/>
+                                <stop offset="1" stop-color="#AA8822"/>
+                            </linearGradient>
+                        </defs>
+                        <circle class="logo-ring" cx="50" cy="50" r="44"/>
+                        <circle class="logo-ring" cx="50" cy="50" r="39" opacity=".55"/>
+                        <path class="logo-ornament" d="M50 8v8m-4-4h8M50 84v8m-4-4h8M8 50h8m-4-4v8m72-4h8m-4-4v8"/>
+                        <path class="logo-ornament" d="M28 34c5-9 13-14 22-14s17 5 22 14M28 66c5 9 13 14 22 14s17-5 22-14"/>
+                        <path class="logo-ornament" d="M34 29c-4-5-9-6-13-5 1 5 4 9 10 11m35-6c4-5 9-6 13-5-1 5-4 9-10 11"/>
+                        <text class="logo-letter" x="50" y="50" direction="ltr" dominant-baseline="central">D</text>
+                    </svg>
+                    <div>
+                        <div class="brand-name">رستوران و کافه دیار</div>
+                        <div class="brand-caption">غذا، قهوه و دسر</div>
+                    </div>
+                </div>
+                <p class="eyebrow">خوش اومدید!</p>
+                <h1>امروز چی میل دارید؟</h1>
+                <p class="hero-copy">از غذای اصلی تا قهوه و دسر؛ منوی دیار رو اینجا ببینید.</p>
+                <div class="hero-actions">
+                    <a class="menu-link" href="#menu">دیدن منو <span aria-hidden="true">←</span></a>
+                    <span class="hero-hint">فقط برای دیدن منو</span>
+                </div>
+            </div>
+            <div class="hero-seal" aria-hidden="true">
+                <div class="seal-inner">
+                    <span class="seal-ornament">✳</span>
+                    <span class="seal-caption">با عشق آماده‌شده در دیار</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="menu-shell" id="menu">
+        <div class="menu-toolbar">
+            <nav class="categories" id="category-tabs" aria-label="دسته‌بندی منو">
+                <button class="cat-btn active" type="button" data-cat="all" aria-pressed="true">همه‌ی منو</button>
+                <button class="cat-btn" type="button" data-cat="main" aria-pressed="false">غذاهای اصلی</button>
+                <button class="cat-btn" type="button" data-cat="starter" aria-pressed="false">پیش‌غذا و سالاد</button>
+                <button class="cat-btn" type="button" data-cat="coffee" aria-pressed="false">قهوه و نوشیدنی</button>
+                <button class="cat-btn" type="button" data-cat="dessert" aria-pressed="false">دسرهای ویژه</button>
+            </nav>
+            <label class="search-box">
+                <span class="visually-hidden" hidden>جست‌وجو در منو</span>
+                <input class="search-input" id="menu-search" type="search" placeholder="جست‌وجو در منو..." autocomplete="off" aria-label="جست‌وجو در منو">
+            </label>
+        </div>
+
+        <section class="intro" aria-labelledby="menu-title">
+            <p class="intro-kicker">یه نگاهی به منو بندازید</p>
+            <h2 id="menu-title">منوی دیار</h2>
+            <p>غذاها، نوشیدنی‌ها و دسرهای دیار، یک‌جا.</p>
+        </section>
+
+        <div id="menu-container" aria-live="polite"></div>
+    </main>
+
+    <footer class="menu-footer">
+        <div>
+            <div class="footer-brand">رستوران و کافه دیار</div>
+            <p class="footer-note">این صفحه فقط برای دیدن منوست؛ سفارش آنلاین نداریم.</p>
+        </div>
+        <span class="footer-mark" aria-hidden="true">D.</span>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
